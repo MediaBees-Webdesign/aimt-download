@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bni1000feuer.de/sitemap.xml
