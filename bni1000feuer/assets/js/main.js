@@ -115,7 +115,7 @@
     if (pauseModal) {
       const intro = $("[data-pause-intro]", pauseModal);
       if (intro) intro.textContent = before
-        ? "Am Mittwoch, 16. Dezember, treffen wir uns noch einmal zum Wichteln im Bistro AufSchalke. Danach machen wir Weihnachtspause."
+        ? "Am Mittwoch, 16. Dezember, treffen wir uns noch einmal zum Wichteln im Bistro AufSchalke. Das ist ein internes Treffen nur für Mitglieder, Gäste sind dort nicht dabei. Danach machen wir Weihnachtspause."
         : "Wir machen gerade Weihnachtspause und freuen uns auf Sie im neuen Jahr!";
       if (!show) closeModal();
       else if (!modalShown) {
@@ -132,7 +132,7 @@
       el.hidden = !show;
       if (!show) return;
       $("[data-pause-text]", el).textContent = before
-        ? "Am Mittwoch, 16. Dezember, treffen wir uns noch einmal zum Wichteln im Bistro AufSchalke. Danach machen wir Weihnachtspause. Das nächste reguläre Treffen ist am Mittwoch, 6. Januar 2027, um 6:45 Uhr im Welcome Hotel Gelsenkirchen, Parkallee 3."
+        ? "Am Mittwoch, 16. Dezember, treffen wir uns noch einmal zum Wichteln im Bistro AufSchalke. Das ist ein internes Treffen nur für Mitglieder, Gäste sind dort nicht dabei. Danach machen wir Weihnachtspause. Das nächste reguläre Treffen ist am Mittwoch, 6. Januar 2027, um 6:45 Uhr im Welcome Hotel Gelsenkirchen, Parkallee 3."
         : "Wir machen gerade Weihnachtspause. Das nächste Treffen ist am Mittwoch, 6. Januar 2027, um 6:45 Uhr im Welcome Hotel Gelsenkirchen, Parkallee 3. Wir freuen uns auf Sie!";
     });
   };
