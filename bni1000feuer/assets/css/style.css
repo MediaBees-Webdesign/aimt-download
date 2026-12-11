@@ -464,3 +464,17 @@ body.pause-modal-open { overflow: hidden; }
 .faq-answer p:last-child { margin-bottom: 0; }
 .faq-answer ol { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
 @media (max-width: 600px) { .faq-item summary { padding: 16px 48px 16px 16px; font-size: 1rem; } .faq-answer { padding: 0 16px 18px; } }
+
+/* Badge-Seite für Mitglieder */
+.badge-page .badge-intro { font-size: 1.1rem; }
+.badge-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; margin: 28px 0 8px; }
+.legal-body .badge-grid { max-width: none; }
+.badge-variant { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; background: #fff; box-shadow: var(--shadow); min-width: 0; }
+.badge-variant h3 { margin-top: 0; }
+.badge-preview { display: flex; align-items: center; justify-content: center; min-height: 120px; padding: 20px; border-radius: var(--radius-sm); background: var(--bg-soft); margin-bottom: 16px; }
+.badge-preview--dark { background: var(--dark); }
+.badge-label { display: block; font-weight: 700; font-size: .85rem; margin-bottom: 6px; color: var(--ink); }
+.badge-code { width: 100%; font: .78rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg-soft); color: var(--text); resize: vertical; box-sizing: border-box; }
+.badge-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.badge-page .btn-ghost { color: var(--red); border-color: var(--red); }
+.badge-page .btn-ghost:hover { color: #fff; background: var(--red); border-color: var(--red); }
