@@ -422,3 +422,29 @@ p { margin: 0 0 1em; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Hinweis: Weihnachtspause (per JS automatisch ein- und ausgeblendet) */
+.pause-notice { margin: 0 0 28px; padding: 18px 22px; border-radius: var(--radius-sm); background: var(--gold); border-left: 8px solid var(--red-deep); color: var(--ink); max-width: 580px; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.pause-notice[hidden] { display: none; }
+.pause-notice strong { display: block; font-family: var(--font-head); font-weight: 800; color: var(--red-deep); letter-spacing: .06em; text-transform: uppercase; font-size: 1.05rem; margin-bottom: 6px; }
+.pause-notice strong::before { content: "\2744\00a0"; }
+.pause-notice p { margin: 0; color: var(--ink); font-size: 1.02rem; line-height: 1.5; font-weight: 600; }
+.pause-notice--dark { margin: 20px 0 0; box-shadow: none; }
+
+/* Pop-up zur Weihnachtspause */
+.pause-modal { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(20, 8, 10, .78); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); animation: pm-fade .35s var(--ease); }
+.pause-modal[hidden] { display: none; }
+.pause-modal__card { position: relative; width: 100%; max-width: 560px; max-height: calc(100vh - 40px); overflow: auto; padding: 44px 36px 36px; text-align: center; color: #fff; border-radius: var(--radius); border: 3px solid var(--gold); background: radial-gradient(circle at 50% 0%, #e2493f 0%, var(--red) 40%, var(--red-deep) 100%); box-shadow: 0 30px 80px rgba(0, 0, 0, .55); animation: pm-pop .45s var(--ease); }
+.pause-modal__flake { margin: 0; font-size: 3rem; line-height: 1; color: var(--gold); }
+.pause-modal__card h2 { margin: 8px 0 14px; color: #fff; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; }
+.pause-modal__intro { margin: 0 0 22px; color: rgba(255, 255, 255, .95); font-size: 1.05rem; line-height: 1.5; }
+.pause-modal__facts { display: grid; gap: 14px; margin: 0 0 26px; text-align: left; }
+.pause-modal__facts > div { padding: 14px 18px; border-radius: var(--radius-sm); background: rgba(0, 0, 0, .28); border-left: 5px solid var(--gold); }
+.pause-modal__facts dt { font-family: var(--font-head); font-weight: 800; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+.pause-modal__facts dd { margin: 0; font-size: 1.15rem; font-weight: 700; color: #fff; line-height: 1.35; }
+.pause-modal__close { position: absolute; top: 10px; right: 14px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.pause-modal__close:hover { background: rgba(255, 255, 255, .3); }
+body.pause-modal-open { overflow: hidden; }
+@keyframes pm-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pm-pop { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: none; } }
+@media (max-width: 599px) { .pause-modal__card { padding: 40px 20px 26px; } .pause-modal__facts dd { font-size: 1.05rem; } }

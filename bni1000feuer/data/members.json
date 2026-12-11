@@ -10,7 +10,7 @@
     "business": "Beratung, IT & Service"
   },
   "members": [
-    {"name": "Adam Kunce", "role": "Entsorgung & Hausservice", "company": "Glück auf Hausservice", "cat": "immobilien", "phone": "0157 54713270", "email": "", "web": "", "neu": true},
+    {"name": "Adam Kunce", "role": "Entsorgung & Hausservice", "company": "Glück auf Hausservice", "cat": "immobilien", "phone": "0157 54713270", "email": "", "web": ""},
     {"name": "Bernd Oestreich", "role": "Balkonanbau", "company": "BalkonAnBau", "cat": "handwerk", "phone": "0209 467553", "email": "email@balkonanbau.de", "web": "balkonanbau.de"},
     {"name": "Daniela Terbrack", "role": "Malermeisterin", "company": "Raumglück", "cat": "handwerk", "phone": "0163 3140476", "email": "info@danielaterbrack.de", "web": "danielaterbrack.de"},
     {"name": "Dirk Mathienz", "role": "Webdesign Agentur", "company": "MediaBees", "cat": "marketing", "phone": "02325 5888555", "email": "dirk@mediabees.de", "web": "mediabees.de"},
@@ -22,11 +22,12 @@
     {"name": "Gero Günther", "role": "IT-Spezialist", "company": "Gigamedia GmbH", "cat": "business", "phone": "0209 1620053-5", "email": "info@gigamedia.de", "web": "gigamedia.de"},
     {"name": "Greta Vosselmann", "role": "Abwassertechnik", "company": "AbflussKlar GmbH", "cat": "handwerk", "phone": "0176 20114693", "email": "", "web": "", "neu": true},
     {"name": "Hakan Bükrücü", "role": "Reha- und Medizintechnik", "company": "Medishop GmbH", "cat": "gesundheit", "phone": "0209 3806860", "email": "info@medishop-gmbh.eu", "web": "medishop-gmbh.eu"},
-    {"name": "Hasan Ogulkanmis", "role": "Trockenbau", "company": "SanO Bau", "cat": "handwerk", "phone": "0159 01064762", "email": "", "web": "", "neu": true},
+    {"name": "Hasan Ogulkanmis", "role": "Trockenbau", "company": "SanO Bau", "cat": "handwerk", "phone": "0159 01064762", "email": "info@sano-bau.de", "web": "sano-bau.de", "neu": true},
     {"name": "Jacqueline Gude", "role": "Dachdeckerbetrieb", "company": "Gude Bedachungen GmbH & Co. KG", "cat": "handwerk", "phone": "0178 1982943", "email": "info@gude-bedachungen.com", "web": "gude-bedachungen.com"},
     {"name": "Jean Pascal Köhler", "role": "Immobilienbewertung", "company": "Immocare Köhler", "cat": "immobilien", "phone": "0177 2160081", "email": "", "web": "", "neu": true},
     {"name": "Jens Taphorn", "role": "Fliesenleger", "company": "Fliesen R. Pollmann", "cat": "handwerk", "phone": "0209 1475180", "email": "info@fliesen-taphorn.de", "web": "fliesenpollmann.de"},
     {"name": "Jürgen Hahn", "role": "Catering", "company": "Der Koch und der Metzger Catering GmbH", "cat": "business", "phone": "0209 177 5401", "email": "juergen.hahn@frisch-vom-metzger.de", "web": "derkochunddermetzger.de"},
+    {"name": "Leon Hopp", "role": "Sanitär, Heizung & Klima", "company": "Zientz Sanitär- und Heizungs GmbH", "cat": "handwerk", "phone": "0209 24979", "email": "info@shk-zientz.de", "web": "shk-zientz.de", "neu": true},
     {"name": "Marco Wydmuch", "role": "Produkt- und Werbefotograf", "company": "businessfoto.pro", "cat": "marketing", "phone": "0172 2100297", "email": "info@businessfoto.de", "web": "businessfoto.pro"},
     {"name": "Maria Tomas", "role": "Bauwerksabdichtung", "company": "Tomas Abdichtungstechnik", "cat": "handwerk", "phone": "0209 3190600", "email": "info@tomas-abdichtungstechnik.de", "web": "tomas-abdichtungstechnik.de"},
     {"name": "Marlon Müller", "role": "Immobilienmakler", "company": "Brummelt & Müller Immobilien GmbH", "cat": "immobilien", "phone": "+49 152 03874990", "email": "mueller@bundm-immobilien.de", "web": "bundm-immobilien.de"},
@@ -47,6 +48,6 @@
     {"name": "Timo Ortiz", "role": "Bausanierung", "company": "K+F-Sanierungs GmbH", "cat": "handwerk", "phone": "0209 43061850", "email": "", "web": ""},
     {"name": "Timon Seitzer", "role": "Videofilmer", "company": "Bunt und Blinkt UG (haftungsbeschränkt)", "cat": "marketing", "phone": "0157 85036293", "email": "brieftaube@buntundblinkt.de", "web": "buntundblinkt.de"},
     {"name": "Uta Reinke", "role": "Notarin", "company": "Dr. Bardelle und Kollegen", "cat": "recht", "phone": "+49 209 3597470", "email": "reinke@bardelle.de", "web": "bardelle.de"},
-    {"name": "Waqas Ihsan", "role": "Telekommunikation", "company": "Smart & Safe Connect GmbH", "cat": "business", "phone": "0209 50318572", "email": "", "web": "", "neu": true}
+    {"name": "Waqas Ihsan", "role": "Telekommunikation", "company": "Smart & Safe Connect GmbH", "cat": "business", "phone": "0209 50318572", "email": "info@sasconnect.de", "web": "sasconnect.de"}
   ]
 }

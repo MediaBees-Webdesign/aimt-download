@@ -76,7 +76,14 @@
     counters.forEach((c) => { if (!reduceMotion) c.textContent = "0"; cio.observe(c); });
   }
 
-  /* Nächstes Treffen: jeden Mittwoch, 6:45 Uhr (deutsche Zeit) */
+  /* Weihnachtspause: Meldung erscheint und verschwindet automatisch.
+     Letztes Treffen vor der Pause: Mi 16.12.2026 (Wichteln, Bistro).
+     Danach Pause bis Mi 06.01.2027, 6:45 Uhr (Welcome Hotel). */
+  const PAUSE_FROM = new Date(2026, 11, 16, 9, 0);  /* ab hier gilt die Pause */
+  const PAUSE_END = new Date(2027, 0, 6, 6, 45);    /* erstes Treffen nach der Pause */
+  const NOTICE_UNTIL = new Date(2027, 0, 6, 9, 0);  /* Meldung danach ausblenden */
+
+  /* Nächstes Treffen: jeden Mittwoch, 6:45 Uhr (deutsche Zeit), in der Pause der 6. Januar */
   const nextMeeting = () => {
     const now = new Date();
     const d = new Date(now);
@@ -84,11 +91,55 @@
     let add = (3 - d.getDay() + 7) % 7;
     if (add === 0 && now > d) add = 7;
     d.setDate(d.getDate() + add);
+    if (d >= PAUSE_FROM && d < PAUSE_END) return new Date(PAUSE_END);
     return d;
+  };
+
+  const pauseNotices = $$("[data-pause-notice]");
+  const pauseModal = $("[data-pause-modal]");
+  let modalShown = false;
+  const closeModal = () => {
+    if (!pauseModal) return;
+    pauseModal.hidden = true;
+    document.body.classList.remove("pause-modal-open");
+  };
+  if (pauseModal) {
+    $$("[data-pause-close]", pauseModal).forEach((b) => b.addEventListener("click", closeModal));
+    pauseModal.addEventListener("click", (e) => { if (e.target === pauseModal) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !pauseModal.hidden) closeModal(); });
+  }
+  const updateNotice = () => {
+    const now = new Date();
+    const show = now < NOTICE_UNTIL;
+    const before = now < PAUSE_FROM;
+    if (pauseModal) {
+      const intro = $("[data-pause-intro]", pauseModal);
+      if (intro) intro.textContent = before
+        ? "Am Mittwoch, 16. Dezember, treffen wir uns noch einmal zum Wichteln im Bistro AufSchalke. Danach machen wir Weihnachtspause."
+        : "Wir machen gerade Weihnachtspause und freuen uns auf Sie im neuen Jahr!";
+      if (!show) closeModal();
+      else if (!modalShown) {
+        modalShown = true;
+        setTimeout(() => {
+          pauseModal.hidden = false;
+          document.body.classList.add("pause-modal-open");
+          const btn = $("button.btn", pauseModal);
+          if (btn) btn.focus();
+        }, 700);
+      }
+    }
+    pauseNotices.forEach((el) => {
+      el.hidden = !show;
+      if (!show) return;
+      $("[data-pause-text]", el).textContent = before
+        ? "Am Mittwoch, 16. Dezember, treffen wir uns noch einmal zum Wichteln im Bistro AufSchalke. Danach machen wir Weihnachtspause. Das nächste reguläre Treffen ist am Mittwoch, 6. Januar 2027, um 6:45 Uhr im Welcome Hotel Gelsenkirchen, Parkallee 3."
+        : "Wir machen gerade Weihnachtspause. Das nächste Treffen ist am Mittwoch, 6. Januar 2027, um 6:45 Uhr im Welcome Hotel Gelsenkirchen, Parkallee 3. Wir freuen uns auf Sie!";
+    });
   };
   const dateEl = $("[data-next-meeting-date]");
   const cd = $("[data-countdown]");
   const updateMeeting = () => {
+    updateNotice();
     const next = nextMeeting();
     if (dateEl) {
       dateEl.textContent = next.toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long" }) + ", 6:45 Uhr";
@@ -113,8 +164,8 @@
   if (map && mapBtn) {
     mapBtn.addEventListener("click", () => {
       const f = document.createElement("iframe");
-      f.src = "https://www.google.com/maps?q=Bistro+auf+Schalke,+Parkallee+1,+45891+Gelsenkirchen&output=embed";
-      f.title = "Karte: Bistro auf Schalke, Parkallee 1, Gelsenkirchen";
+      f.src = "https://www.google.com/maps?q=Welcome+Hotel+Gelsenkirchen,+Parkallee+3,+45891+Gelsenkirchen&output=embed";
+      f.title = "Karte: Welcome Hotel Gelsenkirchen, Parkallee 3, Gelsenkirchen";
       f.loading = "lazy";
       f.referrerPolicy = "no-referrer-when-downgrade";
       map.innerHTML = "";
