@@ -22,6 +22,7 @@
     {"name": "Gero Günther", "role": "IT-Spezialist", "company": "Gigamedia GmbH", "cat": "business", "phone": "0209 1620053-5", "email": "info@gigamedia.de", "web": "gigamedia.de"},
     {"name": "Greta Vosselmann", "role": "Abwassertechnik", "company": "AbflussKlar GmbH", "cat": "handwerk", "phone": "0176 20114693", "email": "", "web": "", "neu": true},
     {"name": "Hakan Bükrücü", "role": "Reha- und Medizintechnik", "company": "Medishop GmbH", "cat": "gesundheit", "phone": "0209 3806860", "email": "info@medishop-gmbh.eu", "web": "medishop-gmbh.eu"},
+    {"name": "Hasan Ogulkanmis", "role": "Trockenbau", "company": "SanO Bau", "cat": "handwerk", "phone": "0159 01064762", "email": "", "web": "", "neu": true},
     {"name": "Jacqueline Gude", "role": "Dachdeckerbetrieb", "company": "Gude Bedachungen GmbH & Co. KG", "cat": "handwerk", "phone": "0178 1982943", "email": "info@gude-bedachungen.com", "web": "gude-bedachungen.com"},
     {"name": "Jean Pascal Köhler", "role": "Immobilienbewertung", "company": "Immocare Köhler", "cat": "immobilien", "phone": "0177 2160081", "email": "", "web": "", "neu": true},
     {"name": "Jens Taphorn", "role": "Fliesenleger", "company": "Fliesen R. Pollmann", "cat": "handwerk", "phone": "0209 1475180", "email": "info@fliesen-taphorn.de", "web": "fliesenpollmann.de"},
